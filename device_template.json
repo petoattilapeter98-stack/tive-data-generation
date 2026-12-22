@@ -1,0 +1,110 @@
+{
+  "EntityName": "VD0001",
+  "EntryTimeEpoch": 1612465056823,
+  "EntryTimeUtc": "2021-02-04T18:57:36.8229403",
+  "Cellular": { "SignalStrength": "Good", "Dbm": -73 },
+  "Temperature": { "Celsius": 23, "Fahrenheit": 73.4000015258789 },
+  "ProbeTemperature": { "Celsius": 32, "Fahrenheit": 89.5999984741211 },
+  "Pressure": { "Psi": 44.0879020690918, "Atmospheric": 3.0000040531158447 },
+  "Humidity": { "Percentage": 33.29999923706055 },
+  "Weather": {
+    "Temperature": { "Celsius": 0, "Fahrenheit": 32 },
+    "Wind": null
+  },
+  "Accelerometer": {
+    "G": 4.115822958620668,
+    "X": 1.100000023841858,
+    "Y": 2.200000047683716,
+    "Z": 3.299999952316284
+  },
+  "Light": { "Lux": 133.26 },
+  "MinLight": { "Lux": 5.22 },
+  "MaxLight": { "Lux": 300 },
+  "Battery": { "Percentage": 55, "IsCharging": false },
+  "Shock": {
+    "G": 10.656894339940518,
+    "X": -10.229999542236328,
+    "Y": 0.1899999976158142,
+    "Z": -2.9800000190734863
+  },
+  "ShockTime": "1970-01-01T00:00:00Z",
+  "Shipment": {
+    "Id": "Public Shipment Id",
+    "Description": "Shipment Description",
+    "WebhookIds": [],
+    "DeviceId": "000000000000000000000001",
+    "DeviceIds": ["000000000000000000000001"],
+    "AutoComplete": false,
+    "ShipFromDate": "2021-02-04T18:57:36.823043+00:00",
+    "ShipFrom": {
+      "Name": null,
+      "Latitude": null,
+      "Longitude": null,
+      "FormattedAddress": null,
+      "Address": {
+        "Street": "56 Roland Street",
+        "Sublocality": "",
+        "Locality": "Boston",
+        "State": "MA",
+        "Country": "USA",
+        "ZipCode": "02129"
+      },
+      "LocationMethod": null,
+      "Accuracy": null
+    },
+    "ShipTo": {
+      "Name": null,
+      "Latitude": null,
+      "Longitude": null,
+      "FormattedAddress": null,
+      "Address": {
+        "Street": "56 Roland Street",
+        "Sublocality": "",
+        "Locality": "Boston",
+        "State": "MA",
+        "Country": "USA",
+        "ZipCode": "02129"
+      },
+      "LocationMethod": null,
+      "Accuracy": null
+    },
+    "CustomFields": [
+      { "Label": "Custom Field Label", "Value": "Custom Field Value" }
+    ],
+    "CreatedByUserId": null,
+    "CreatedDate": null,
+    "UpdatedDate": null,
+    "UpdatedByUserId": null,
+    "AlertProfileIds": [],
+    "AutoCompleteHoursDelay": 1,
+    "MeanKineticTemperature": null,
+    "StandardDeviation": null,
+    "DegreeMinutes": null,
+    "RouteDistanceLeftInKm": 100.11,
+    "RouteDistanceLeftInMiles": 62.21,
+    "CurrentEtaUtc": "2021-02-05T18:25:32Z",
+    "TimeRemainingMinutes": 1440,
+    "SharedUrl": null,
+    "Carrier": null,
+    "ContainerId": null
+  },
+  "AccountId": 123,
+  "DeviceId": "000000000000000000000001",
+  "DeviceName": "VD0001",
+  "ShipmentId": "Public Shipment Id",
+  "PublicShipmentId": null,
+  "Location": {
+    "Name": null,
+    "Latitude": 42.3983903,
+    "Longitude": -71.12880539999999,
+    "FormattedAddress": "56 Roland Street, Charlestown, Boston, MA 02129, USA",
+    "Address": null,
+    "LocationMethod": null,
+    "Accuracy": {
+      "Meters": null,
+      "Kilometers": null,
+      "Miles": null,
+      "Feet": null
+    }
+  }
+}
